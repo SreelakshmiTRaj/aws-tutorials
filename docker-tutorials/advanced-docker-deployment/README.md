@@ -2,7 +2,7 @@
 
 A step-by-step guide to preparing a web application for production using Docker and AWS, covering containerization, networking, persistent storage, Amazon ECR, Docker Swarm, rolling updates, and vulnerability scanning.
 
-📄 [Full tutorial PDF](/doc/Docker_Advanced_Deployment.pdf)
+📄 [Full tutorial PDF](./doc/Docker_Advanced_Deployment.pdf)
 
 ---
 
